@@ -1,0 +1,32 @@
+{
+  "name": "deaddrop-mcp",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "MCP server for DeadDrop - AI agents create and reveal self-destructing one-time secrets. Encrypts client-side (zero-knowledge) and pays $0.01/call in USDC via x402 on Base.",
+  "bin": { "deaddrop-mcp": "server.mjs" },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jerrywrongalot-byte/deaddrop-mcp.git"
+  },
+  "homepage": "https://deaddrop.jerrywrongalot.workers.dev",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "x402",
+    "secrets",
+    "one-time-secret",
+    "zero-knowledge",
+    "usdc",
+    "base",
+    "agent-payments"
+  ],
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "viem": "^2.21.26",
+    "x402-fetch": "^1.2.0",
+    "zod": "^3.24.2"
+  }
+}
