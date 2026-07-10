@@ -5,6 +5,8 @@ MCP-capable) share secrets through [DeadDrop](https://deaddrop.jerrywrongalot.wo
 self-destructing one-time links, paid per call with USDC over
 [x402](https://www.x402.org).
 
+![DeadDrop demo: a secret is created, shared as a link, and destroyed after one read](demo.gif)
+
 Two tools:
 
 - **`deaddrop_create_secret`** - encrypts the secret locally (AES-256-GCM),
